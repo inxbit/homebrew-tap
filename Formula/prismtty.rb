@@ -7,20 +7,20 @@ class Prismtty < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/inxbit/prismtty/releases/download/v1.5.2/prismtty-1.5.2-darwin-aarch64.tar.gz"
-      sha256 "59da6f152a3f6be7eb9870343ed95e344a64b1e6d502d62fc97520b8be73e2f9"
+      url "https://github.com/inxbit/prismtty/releases/download/v1.5.3/prismtty-1.5.3-darwin-aarch64.tar.gz"
+      sha256 "c5ceefb760455f6bacae4917d7008e5636574caae7743c304a37191fa23b0f45"
     else
-      url "https://github.com/inxbit/prismtty/releases/download/v1.5.2/prismtty-1.5.2-darwin-x86_64.tar.gz"
-      sha256 "7f4e91316f9f35122a6f470a49296a4d47f62e3abb20bc429b834561fb5be274"
+      url "https://github.com/inxbit/prismtty/releases/download/v1.5.3/prismtty-1.5.3-darwin-x86_64.tar.gz"
+      sha256 "ba744ecb6929df771e921ebcc826857a4fc45b6d6716d620b67265866aae2fe7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/inxbit/prismtty/releases/download/v1.5.2/prismtty-1.5.2-linux-x86_64.tar.gz"
-      sha256 "3c20ad24c7e7e1ba673a7db43bb0f037352fdf8887a2bfa9390e928437de596a"
+      url "https://github.com/inxbit/prismtty/releases/download/v1.5.3/prismtty-1.5.3-linux-x86_64.tar.gz"
+      sha256 "e91289af16f135ff1de8e6ca67ae8610c9c7f840e02b66fa0c489f1beb9d27b9"
     else
-      odie "Linux ARM release artifacts are not published for PrismTTY 1.5.2"
+      odie "Linux ARM release artifacts are not published for PrismTTY 1.5.3"
     end
   end
 
